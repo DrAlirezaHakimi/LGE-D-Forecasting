@@ -1,0 +1,11 @@
+LGE-D ESWA final validation summary
+Generated at: 2026-06-18 18:40:40
+Mode: full; repeats=5; train_sizes=[3, 5, 10, 20, 50, 100]; horizons=[1, 2, 3, 5, 10]; test_size=200; origin_stride=5
+Total runtime seconds: 20668.16
+Total rows: 31850; datasets: 76; models: 14
+Diagnostic correlation: Spearman rho=0.2459, p=0.03227, n=76 datasets
+LGE in geometric_suitable: median_MAE=0.04366, median_R2=0.9999, mean_rank=6.89, median_total_time=0.0002444s
+LGE in non_geometric_control: median_MAE=1.173, median_R2=0.3529, mean_rank=10.65, median_total_time=0.0002443s
+LGE in real_public: median_MAE=0.7687, median_R2=0.8726, mean_rank=5.529, median_total_time=0.0002459s
+LGE in smooth_physical: median_MAE=1.695, median_R2=0.9353, mean_rank=8.912, median_total_time=0.0002457s
+Best threshold by median regret: tau=0.55, median regret=0, LGE selection fraction=0.121

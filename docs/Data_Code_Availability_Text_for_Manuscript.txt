@@ -1,0 +1,10 @@
+Data and code availability
+
+The complete source code, generated benchmark definitions, public-data loaders, result tables, run manifest, and figure-generation scripts used in this study are publicly available in the archived repository:
+
+Hakimi, A. (2026). LGE-D: Conservative Zero-Training Diagnostic Gatekeeper for Time-Series Forecasting, version 1.0.0. Zenodo. https://doi.org/10.5281/zenodo.xxxxxxx
+
+The active development repository is available at:
+https://github.com/DrAlirezaHakimi/LGE-D-Forecasting
+
+The repository includes the scripts required to reproduce the final validation run, including run_eswa_final.py, the full metrics table, group summaries, real-public-dataset summaries, diagnostic-correlation results, threshold-sensitivity results, multi-lead stress-test outputs, statistical-test outputs, local-method ablation outputs, and all figures used in the manuscript. Public datasets retain their original licenses and provenance; generated benchmark definitions and derived result tables are included for reproducibility.

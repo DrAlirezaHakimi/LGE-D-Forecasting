@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this software or benchmark package, please cite it as below."
+title: "LGE-D: Conservative Zero-Training Diagnostic Gatekeeper for Time-Series Forecasting"
+authors:
+  - family-names: Hakimi
+    given-names: Alireza
+    email: dr.alireza.hakimi@gmail.com
+version: 1.0.0
+date-released: 2026-06-18
+license: MIT
+repository-code: "https://github.com/DrAlirezaHakimi/LGE-D-Forecasting"
+# After archiving the GitHub release on Zenodo, add the DOI here:
+# doi: 10.5281/zenodo.xxxxxxx
